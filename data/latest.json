@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:13:14.277685+00:00",
+  "generated_at": "2026-12-04T21:05:17.342150+00:00",
   "metrics": [
     {
       "id": "DFF",
@@ -8,18 +8,14 @@
       "unit": "%",
       "importance": 5,
       "value": 3.89,
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "change": 0.0,
       "status": "neutral",
       "source": "FRED",
       "source_title": "Federal Funds Effective Rate",
       "frequency": "Daily, 7-Day",
-      "last_updated": "2026-12-02 15:16:54-06",
+      "last_updated": "2026-12-03 15:16:36-06",
       "history": [
-        {
-          "date": "2026-04-06",
-          "value": 3.64
-        },
         {
           "date": "2026-04-07",
           "value": 3.64
@@ -975,6 +971,10 @@
         {
           "date": "2026-12-01",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.89
         }
       ]
     },
@@ -984,19 +984,15 @@
       "section": "Rates",
       "unit": "%",
       "importance": 4,
-      "value": 4.32,
-      "date": "2026-12-01",
-      "change": 0.0,
-      "status": "neutral",
+      "value": 4.33,
+      "date": "2026-12-02",
+      "change": 0.009999999999999787,
+      "status": "negative",
       "source": "FRED",
       "source_title": "Market Yield on U.S. Treasury Securities at 3-Month Constant Maturity, Quoted on an Investment Basis",
       "frequency": "Daily",
-      "last_updated": "2026-12-02 15:17:00-06",
+      "last_updated": "2026-12-03 15:16:42-06",
       "history": [
-        {
-          "date": "2025-12-16",
-          "value": 3.64
-        },
         {
           "date": "2025-12-17",
           "value": 3.64
@@ -1952,6 +1948,10 @@
         {
           "date": "2026-12-01",
           "value": 4.32
+        },
+        {
+          "date": "2026-12-02",
+          "value": 4.33
         }
       ]
     },
@@ -1961,19 +1961,15 @@
       "section": "Rates",
       "unit": "%",
       "importance": 5,
-      "value": 4.84,
-      "date": "2026-12-01",
-      "change": 0.09999999999999964,
+      "value": 4.86,
+      "date": "2026-12-02",
+      "change": 0.020000000000000462,
       "status": "negative",
       "source": "FRED",
       "source_title": "Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity, Quoted on an Investment Basis",
       "frequency": "Daily",
-      "last_updated": "2026-12-02 15:17:00-06",
+      "last_updated": "2026-12-03 15:16:37-06",
       "history": [
-        {
-          "date": "2025-12-16",
-          "value": 3.48
-        },
         {
           "date": "2025-12-17",
           "value": 3.49
@@ -2929,6 +2925,10 @@
         {
           "date": "2026-12-01",
           "value": 4.84
+        },
+        {
+          "date": "2026-12-02",
+          "value": 4.86
         }
       ]
     },
@@ -2938,19 +2938,15 @@
       "section": "Rates",
       "unit": "%",
       "importance": 4,
-      "value": 4.89,
-      "date": "2026-12-01",
-      "change": 0.1299999999999999,
+      "value": 4.91,
+      "date": "2026-12-02",
+      "change": 0.020000000000000462,
       "status": "negative",
       "source": "FRED",
       "source_title": "Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis",
       "frequency": "Daily",
-      "last_updated": "2026-12-02 15:16:52-06",
+      "last_updated": "2026-12-03 15:16:37-06",
       "history": [
-        {
-          "date": "2025-12-16",
-          "value": 3.69
-        },
         {
           "date": "2025-12-17",
           "value": 3.7
@@ -3906,6 +3902,10 @@
         {
           "date": "2026-12-01",
           "value": 4.89
+        },
+        {
+          "date": "2026-12-02",
+          "value": 4.91
         }
       ]
     },
@@ -3915,19 +3915,15 @@
       "section": "Rates",
       "unit": "%",
       "importance": 5,
-      "value": 5.06,
-      "date": "2026-12-01",
-      "change": 0.1299999999999999,
+      "value": 5.07,
+      "date": "2026-12-02",
+      "change": 0.010000000000000675,
       "status": "negative",
       "source": "FRED",
       "source_title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",
       "frequency": "Daily",
-      "last_updated": "2026-12-02 15:16:52-06",
+      "last_updated": "2026-12-03 15:16:44-06",
       "history": [
-        {
-          "date": "2025-12-16",
-          "value": 4.15
-        },
         {
           "date": "2025-12-17",
           "value": 4.16
@@ -4883,6 +4879,10 @@
         {
           "date": "2026-12-01",
           "value": 5.06
+        },
+        {
+          "date": "2026-12-02",
+          "value": 5.07
         }
       ]
     },
@@ -4892,19 +4892,15 @@
       "section": "Rates",
       "unit": "%",
       "importance": 4,
-      "value": 5.41,
-      "date": "2026-12-01",
-      "change": 0.10000000000000053,
+      "value": 5.42,
+      "date": "2026-12-02",
+      "change": 0.009999999999999787,
       "status": "negative",
       "source": "FRED",
       "source_title": "Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis",
       "frequency": "Daily",
-      "last_updated": "2026-12-02 15:16:53-06",
+      "last_updated": "2026-12-03 15:16:43-06",
       "history": [
-        {
-          "date": "2025-12-16",
-          "value": 4.82
-        },
         {
           "date": "2025-12-17",
           "value": 4.83
@@ -5860,6 +5856,10 @@
         {
           "date": "2026-12-01",
           "value": 5.41
+        },
+        {
+          "date": "2026-12-02",
+          "value": 5.42
         }
       ]
     },
@@ -5869,19 +5869,15 @@
       "section": "Rates",
       "unit": "pp",
       "importance": 4,
-      "value": 0.21,
-      "date": "2026-12-02",
-      "change": -0.010000000000000009,
-      "status": "negative",
+      "value": 0.22,
+      "date": "2026-12-03",
+      "change": 0.010000000000000009,
+      "status": "positive",
       "source": "FRED",
       "source_title": "10-Year Treasury Constant Maturity Minus 2-Year Treasury Constant Maturity",
       "frequency": "Daily",
-      "last_updated": "2026-12-02 16:02:37-06",
+      "last_updated": "2026-12-03 16:02:32-06",
       "history": [
-        {
-          "date": "2025-12-17",
-          "value": 0.67
-        },
         {
           "date": "2025-12-18",
           "value": 0.66
@@ -6837,6 +6833,10 @@
         {
           "date": "2026-12-02",
           "value": 0.21
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.22
         }
       ]
     },
@@ -6847,18 +6847,14 @@
       "unit": "pp",
       "importance": 4,
       "value": 0.74,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "change": 0.0,
       "status": "neutral",
       "source": "FRED",
       "source_title": "10-Year Treasury Constant Maturity Minus 3-Month Treasury Constant Maturity",
       "frequency": "Daily",
-      "last_updated": "2026-12-02 16:02:41-06",
+      "last_updated": "2026-12-03 16:02:29-06",
       "history": [
-        {
-          "date": "2025-12-17",
-          "value": 0.52
-        },
         {
           "date": "2025-12-18",
           "value": 0.5
@@ -7814,6 +7810,10 @@
         {
           "date": "2026-12-02",
           "value": 0.74
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.74
         }
       ]
     },
@@ -7823,19 +7823,15 @@
       "section": "Rates",
       "unit": "%",
       "importance": 5,
-      "value": 2.88,
-      "date": "2026-12-01",
-      "change": 0.10000000000000009,
+      "value": 2.91,
+      "date": "2026-12-02",
+      "change": 0.03000000000000025,
       "status": "negative",
       "source": "FRED",
       "source_title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",
       "frequency": "Daily",
-      "last_updated": "2026-12-02 15:16:55-06",
+      "last_updated": "2026-12-03 15:16:41-06",
       "history": [
-        {
-          "date": "2025-12-16",
-          "value": 1.92
-        },
         {
           "date": "2025-12-17",
           "value": 1.92
@@ -8791,6 +8787,10 @@
         {
           "date": "2026-12-01",
           "value": 2.88
+        },
+        {
+          "date": "2026-12-02",
+          "value": 2.91
         }
       ]
     },
@@ -12708,19 +12708,15 @@
       "section": "Inflation",
       "unit": "%",
       "importance": 4,
-      "value": 2.19,
-      "date": "2026-12-02",
-      "change": -0.010000000000000231,
+      "value": 2.15,
+      "date": "2026-12-03",
+      "change": -0.040000000000000036,
       "status": "positive",
       "source": "FRED",
       "source_title": "5-Year Breakeven Inflation Rate",
       "frequency": "Daily",
-      "last_updated": "2026-12-02 16:02:40-06",
+      "last_updated": "2026-12-03 16:02:30-06",
       "history": [
-        {
-          "date": "2025-12-17",
-          "value": 2.26
-        },
         {
           "date": "2025-12-18",
           "value": 2.26
@@ -13676,6 +13672,10 @@
         {
           "date": "2026-12-02",
           "value": 2.19
+        },
+        {
+          "date": "2026-12-03",
+          "value": 2.15
         }
       ]
     },
@@ -13685,19 +13685,15 @@
       "section": "Inflation",
       "unit": "%",
       "importance": 4,
-      "value": 2.16,
-      "date": "2026-12-02",
-      "change": -0.020000000000000018,
+      "value": 2.13,
+      "date": "2026-12-03",
+      "change": -0.03000000000000025,
       "status": "positive",
       "source": "FRED",
       "source_title": "10-Year Breakeven Inflation Rate",
       "frequency": "Daily",
-      "last_updated": "2026-12-02 16:02:39-06",
+      "last_updated": "2026-12-03 16:02:29-06",
       "history": [
-        {
-          "date": "2025-12-17",
-          "value": 2.24
-        },
         {
           "date": "2025-12-18",
           "value": 2.24
@@ -14653,6 +14649,10 @@
         {
           "date": "2026-12-02",
           "value": 2.16
+        },
+        {
+          "date": "2026-12-03",
+          "value": 2.13
         }
       ]
     },
@@ -14662,19 +14662,15 @@
       "section": "Labor",
       "unit": "%",
       "importance": 5,
-      "value": 4.1,
-      "date": "2026-10-01",
-      "change": -0.10000000000000053,
+      "value": 4.0,
+      "date": "2026-11-01",
+      "change": -0.09999999999999964,
       "status": "negative",
       "source": "FRED",
       "source_title": "Unemployment Rate",
       "frequency": "Monthly",
-      "last_updated": "2026-11-06 09:43:15-06",
+      "last_updated": "2026-12-04 07:50:37-06",
       "history": [
-        {
-          "date": "2006-10-01",
-          "value": 4.4
-        },
         {
           "date": "2006-11-01",
           "value": 4.5
@@ -15630,6 +15626,10 @@
         {
           "date": "2026-10-01",
           "value": 4.1
+        },
+        {
+          "date": "2026-11-01",
+          "value": 4.0
         }
       ]
     },
@@ -15639,19 +15639,15 @@
       "section": "Labor",
       "unit": "thousands",
       "importance": 5,
-      "value": 165.0,
-      "date": "2026-10-01",
-      "change": 105.0,
-      "status": "positive",
+      "value": -6.0,
+      "date": "2026-11-01",
+      "change": -150.0,
+      "status": "negative",
       "source": "FRED",
       "source_title": "All Employees, Total Nonfarm",
       "frequency": "Monthly",
-      "last_updated": "2026-11-06 09:43:20-06",
+      "last_updated": "2026-12-04 07:50:38-06",
       "history": [
-        {
-          "date": "2006-11-01",
-          "value": 217.0
-        },
         {
           "date": "2006-12-01",
           "value": 189.0
@@ -16602,11 +16598,15 @@
         },
         {
           "date": "2026-09-01",
-          "value": 60.0
+          "value": 3.0
         },
         {
           "date": "2026-10-01",
-          "value": 165.0
+          "value": 144.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": -6.0
         }
       ]
     },
@@ -18570,19 +18570,15 @@
       "section": "Labor",
       "unit": "%",
       "importance": 3,
-      "value": 61.9,
-      "date": "2026-10-01",
-      "change": 0.10000000000000142,
-      "status": "positive",
+      "value": 61.8,
+      "date": "2026-11-01",
+      "change": -0.10000000000000142,
+      "status": "negative",
       "source": "FRED",
       "source_title": "Labor Force Participation Rate",
       "frequency": "Monthly",
-      "last_updated": "2026-11-06 09:42:44-06",
+      "last_updated": "2026-12-04 07:49:52-06",
       "history": [
-        {
-          "date": "2006-10-01",
-          "value": 66.2
-        },
         {
           "date": "2006-11-01",
           "value": 66.3
@@ -19538,6 +19534,10 @@
         {
           "date": "2026-10-01",
           "value": 61.9
+        },
+        {
+          "date": "2026-11-01",
+          "value": 61.8
         }
       ]
     },
@@ -19547,14 +19547,14 @@
       "section": "Labor",
       "unit": "$/hr",
       "importance": 4,
-      "value": 3.1207598371777445,
-      "date": "2026-10-01",
-      "change": -0.04000310560152709,
+      "value": 2.972972972972987,
+      "date": "2026-11-01",
+      "change": -0.20206094832959653,
       "status": "negative",
       "source": "FRED",
       "source_title": "Average Hourly Earnings of All Employees, Total Private",
       "frequency": "Monthly",
-      "last_updated": "2026-11-06 09:42:53-06",
+      "last_updated": "2026-12-04 07:50:12-06",
       "history": [
         {
           "date": "2007-03-01",
@@ -20494,11 +20494,15 @@
         },
         {
           "date": "2026-09-01",
-          "value": 3.1607629427792716
+          "value": 3.215258855585823
         },
         {
           "date": "2026-10-01",
-          "value": 3.1207598371777445
+          "value": 3.1750339213025836
+        },
+        {
+          "date": "2026-11-01",
+          "value": 2.972972972972987
         }
       ]
     },
@@ -28217,23 +28221,15 @@
       "section": "Financial Conditions",
       "unit": "%",
       "importance": 5,
-      "value": 3.51,
-      "date": "2026-12-01",
-      "change": -0.0900000000000003,
-      "status": "positive",
+      "value": 3.48,
+      "date": "2026-12-03",
+      "change": 0.0,
+      "status": "neutral",
       "source": "FRED",
       "source_title": "ICE BofA US High Yield Index Option-Adjusted Spread",
       "frequency": "Daily, Close",
-      "last_updated": "2026-12-02 09:20:32-06",
+      "last_updated": "2026-12-04 09:21:40-06",
       "history": [
-        {
-          "date": "2026-01-05",
-          "value": 2.81
-        },
-        {
-          "date": "2026-01-06",
-          "value": 2.79
-        },
         {
           "date": "2026-01-07",
           "value": 2.79
@@ -29185,6 +29181,14 @@
         {
           "date": "2026-12-01",
           "value": 3.51
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.48
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.48
         }
       ]
     },
@@ -29194,23 +29198,15 @@
       "section": "Financial Conditions",
       "unit": "%",
       "importance": 4,
-      "value": 0.95,
-      "date": "2026-12-01",
-      "change": -0.010000000000000009,
+      "value": 0.93,
+      "date": "2026-12-03",
+      "change": -0.009999999999999898,
       "status": "positive",
       "source": "FRED",
       "source_title": "ICE BofA US Corporate Index Option-Adjusted Spread",
       "frequency": "Daily, Close",
-      "last_updated": "2026-12-02 09:20:39-06",
+      "last_updated": "2026-12-04 09:15:39-06",
       "history": [
-        {
-          "date": "2026-01-05",
-          "value": 0.79
-        },
-        {
-          "date": "2026-01-06",
-          "value": 0.79
-        },
         {
           "date": "2026-01-07",
           "value": 0.79
@@ -30162,6 +30158,14 @@
         {
           "date": "2026-12-01",
           "value": 0.95
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0.94
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.93
         }
       ]
     },
@@ -30171,19 +30175,15 @@
       "section": "Financial Conditions",
       "unit": "index",
       "importance": 5,
-      "value": 18.38,
-      "date": "2026-12-02",
-      "change": -0.8800000000000026,
-      "status": "positive",
+      "value": 18.46,
+      "date": "2026-12-03",
+      "change": 0.08000000000000185,
+      "status": "negative",
       "source": "FRED",
       "source_title": "CBOE Volatility Index: VIX",
       "frequency": "Daily, Close",
-      "last_updated": "2026-12-03 08:38:32-06",
+      "last_updated": "2026-12-04 08:37:28-06",
       "history": [
-        {
-          "date": "2025-12-30",
-          "value": 14.33
-        },
         {
           "date": "2025-12-31",
           "value": 14.95
@@ -31139,6 +31139,10 @@
         {
           "date": "2026-12-02",
           "value": 18.38
+        },
+        {
+          "date": "2026-12-03",
+          "value": 18.46
         }
       ]
     },
@@ -31148,19 +31152,15 @@
       "section": "Liquidity",
       "unit": "$mn",
       "importance": 4,
-      "value": 6732044.0,
-      "date": "2026-11-25",
-      "change": -9408.0,
-      "status": "negative",
+      "value": 6737773.0,
+      "date": "2026-12-02",
+      "change": 5729.0,
+      "status": "positive",
       "source": "FRED",
       "source_title": "Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level",
       "frequency": "Weekly, As of Wednesday",
-      "last_updated": "2026-11-27 15:31:45-06",
+      "last_updated": "2026-12-03 15:32:44-06",
       "history": [
-        {
-          "date": "2022-04-27",
-          "value": 8939199.0
-        },
         {
           "date": "2022-05-04",
           "value": 8939972.0
@@ -32116,6 +32116,10 @@
         {
           "date": "2026-11-25",
           "value": 6732044.0
+        },
+        {
+          "date": "2026-12-02",
+          "value": 6737773.0
         }
       ]
     },
@@ -32125,19 +32129,15 @@
       "section": "Liquidity",
       "unit": "$bn",
       "importance": 4,
-      "value": 902038.0,
-      "date": "2026-11-25",
-      "change": -14575.0,
-      "status": "negative",
+      "value": 962700.0,
+      "date": "2026-12-02",
+      "change": 60662.0,
+      "status": "positive",
       "source": "FRED",
       "source_title": "Liabilities and Capital: Liabilities: Deposits with F.R. Banks, Other Than Reserve Balances: U.S. Treasury, General Account: Week Average",
       "frequency": "Weekly, Ending Wednesday",
-      "last_updated": "2026-11-27 15:31:39-06",
+      "last_updated": "2026-12-03 15:32:17-06",
       "history": [
-        {
-          "date": "2022-04-27",
-          "value": 944328.0
-        },
         {
           "date": "2022-05-04",
           "value": 945478.0
@@ -33093,6 +33093,10 @@
         {
           "date": "2026-11-25",
           "value": 902038.0
+        },
+        {
+          "date": "2026-12-02",
+          "value": 962700.0
         }
       ]
     },
@@ -33102,23 +33106,15 @@
       "section": "Liquidity",
       "unit": "$bn",
       "importance": 4,
-      "value": 0.876,
-      "date": "2026-12-02",
-      "change": 0.30600000000000005,
-      "status": "positive",
+      "value": 0.504,
+      "date": "2026-12-04",
+      "change": -0.43599999999999994,
+      "status": "negative",
       "source": "FRED",
       "source_title": "Overnight Reverse Repurchase Agreements: Treasury Securities Sold by the Federal Reserve in the Temporary Open Market Operations",
       "frequency": "Daily",
-      "last_updated": "2026-12-02 13:02:31-06",
+      "last_updated": "2026-12-04 13:02:37-06",
       "history": [
-        {
-          "date": "2025-12-16",
-          "value": 1.554
-        },
-        {
-          "date": "2025-12-17",
-          "value": 10.361
-        },
         {
           "date": "2025-12-18",
           "value": 11.708
@@ -34070,6 +34066,14 @@
         {
           "date": "2026-12-02",
           "value": 0.876
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.94
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0.504
         }
       ]
     },
