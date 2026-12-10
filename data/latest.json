@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:41:40.940642+00:00",
+  "generated_at": "2026-12-10T03:27:23.093277+00:00",
   "metrics": [
     {
       "id": "DFF",
@@ -8,18 +8,14 @@
       "unit": "%",
       "importance": 5,
       "value": 3.89,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "change": 0.0,
       "status": "neutral",
       "source": "FRED",
       "source_title": "Federal Funds Effective Rate",
       "frequency": "Daily, 7-Day",
-      "last_updated": "2026-12-08 15:16:39-06",
+      "last_updated": "2026-12-09 15:16:29-06",
       "history": [
-        {
-          "date": "2026-04-12",
-          "value": 3.64
-        },
         {
           "date": "2026-04-13",
           "value": 3.64
@@ -975,6 +971,10 @@
         {
           "date": "2026-12-07",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.89
         }
       ]
     },
@@ -985,18 +985,14 @@
       "unit": "%",
       "importance": 4,
       "value": 4.37,
-      "date": "2026-12-07",
-      "change": 0.03000000000000025,
-      "status": "negative",
+      "date": "2026-12-08",
+      "change": 0.0,
+      "status": "neutral",
       "source": "FRED",
       "source_title": "Market Yield on U.S. Treasury Securities at 3-Month Constant Maturity, Quoted on an Investment Basis",
       "frequency": "Daily",
-      "last_updated": "2026-12-08 15:16:49-06",
+      "last_updated": "2026-12-09 15:16:32-06",
       "history": [
-        {
-          "date": "2025-12-22",
-          "value": 3.64
-        },
         {
           "date": "2025-12-23",
           "value": 3.65
@@ -1952,6 +1948,10 @@
         {
           "date": "2026-12-07",
           "value": 4.37
+        },
+        {
+          "date": "2026-12-08",
+          "value": 4.37
         }
       ]
     },
@@ -1961,19 +1961,15 @@
       "section": "Rates",
       "unit": "%",
       "importance": 5,
-      "value": 4.79,
-      "date": "2026-12-07",
-      "change": 0.0,
-      "status": "neutral",
+      "value": 4.83,
+      "date": "2026-12-08",
+      "change": 0.040000000000000036,
+      "status": "negative",
       "source": "FRED",
       "source_title": "Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity, Quoted on an Investment Basis",
       "frequency": "Daily",
-      "last_updated": "2026-12-08 15:16:38-06",
+      "last_updated": "2026-12-09 15:16:31-06",
       "history": [
-        {
-          "date": "2025-12-22",
-          "value": 3.44
-        },
         {
           "date": "2025-12-23",
           "value": 3.48
@@ -2929,6 +2925,10 @@
         {
           "date": "2026-12-07",
           "value": 4.79
+        },
+        {
+          "date": "2026-12-08",
+          "value": 4.83
         }
       ]
     },
@@ -2938,19 +2938,15 @@
       "section": "Rates",
       "unit": "%",
       "importance": 4,
-      "value": 4.84,
-      "date": "2026-12-07",
-      "change": -0.009999999999999787,
-      "status": "positive",
+      "value": 4.85,
+      "date": "2026-12-08",
+      "change": 0.009999999999999787,
+      "status": "negative",
       "source": "FRED",
       "source_title": "Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis",
       "frequency": "Daily",
-      "last_updated": "2026-12-08 15:16:49-06",
+      "last_updated": "2026-12-09 15:16:34-06",
       "history": [
-        {
-          "date": "2025-12-22",
-          "value": 3.71
-        },
         {
           "date": "2025-12-23",
           "value": 3.72
@@ -3906,6 +3902,10 @@
         {
           "date": "2026-12-07",
           "value": 4.84
+        },
+        {
+          "date": "2026-12-08",
+          "value": 4.85
         }
       ]
     },
@@ -3916,18 +3916,14 @@
       "unit": "%",
       "importance": 5,
       "value": 5.01,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "change": 0.0,
       "status": "neutral",
       "source": "FRED",
       "source_title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",
       "frequency": "Daily",
-      "last_updated": "2026-12-08 15:16:42-06",
+      "last_updated": "2026-12-09 15:16:29-06",
       "history": [
-        {
-          "date": "2025-12-22",
-          "value": 4.17
-        },
         {
           "date": "2025-12-23",
           "value": 4.18
@@ -4883,6 +4879,10 @@
         {
           "date": "2026-12-07",
           "value": 5.01
+        },
+        {
+          "date": "2026-12-08",
+          "value": 5.01
         }
       ]
     },
@@ -4892,19 +4892,15 @@
       "section": "Rates",
       "unit": "%",
       "importance": 4,
-      "value": 5.37,
-      "date": "2026-12-07",
-      "change": 0.0,
-      "status": "neutral",
+      "value": 5.38,
+      "date": "2026-12-08",
+      "change": 0.009999999999999787,
+      "status": "negative",
       "source": "FRED",
       "source_title": "Market Yield on U.S. Treasury Securities at 30-Year Constant Maturity, Quoted on an Investment Basis",
       "frequency": "Daily",
-      "last_updated": "2026-12-08 15:16:48-06",
+      "last_updated": "2026-12-09 15:16:32-06",
       "history": [
-        {
-          "date": "2025-12-22",
-          "value": 4.84
-        },
         {
           "date": "2025-12-23",
           "value": 4.83
@@ -5860,6 +5856,10 @@
         {
           "date": "2026-12-07",
           "value": 5.37
+        },
+        {
+          "date": "2026-12-08",
+          "value": 5.38
         }
       ]
     },
@@ -5869,19 +5869,15 @@
       "section": "Rates",
       "unit": "pp",
       "importance": 4,
-      "value": 0.18,
-      "date": "2026-12-08",
-      "change": -0.04000000000000001,
+      "value": 0.14,
+      "date": "2026-12-09",
+      "change": -0.03999999999999998,
       "status": "negative",
       "source": "FRED",
       "source_title": "10-Year Treasury Constant Maturity Minus 2-Year Treasury Constant Maturity",
       "frequency": "Daily",
-      "last_updated": "2026-12-08 16:02:32-06",
+      "last_updated": "2026-12-09 16:02:38-06",
       "history": [
-        {
-          "date": "2025-12-23",
-          "value": 0.7
-        },
         {
           "date": "2025-12-24",
           "value": 0.68
@@ -6837,6 +6833,10 @@
         {
           "date": "2026-12-08",
           "value": 0.18
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0.14
         }
       ]
     },
@@ -6846,19 +6846,15 @@
       "section": "Rates",
       "unit": "pp",
       "importance": 4,
-      "value": 0.64,
-      "date": "2026-12-08",
-      "change": 0.0,
-      "status": "neutral",
+      "value": 0.54,
+      "date": "2026-12-09",
+      "change": -0.09999999999999998,
+      "status": "negative",
       "source": "FRED",
       "source_title": "10-Year Treasury Constant Maturity Minus 3-Month Treasury Constant Maturity",
       "frequency": "Daily",
-      "last_updated": "2026-12-08 16:02:29-06",
+      "last_updated": "2026-12-09 16:02:42-06",
       "history": [
-        {
-          "date": "2025-12-23",
-          "value": 0.53
-        },
         {
           "date": "2025-12-24",
           "value": 0.46
@@ -7814,6 +7810,10 @@
         {
           "date": "2026-12-08",
           "value": 0.64
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0.54
         }
       ]
     },
@@ -7823,19 +7823,15 @@
       "section": "Rates",
       "unit": "%",
       "importance": 5,
-      "value": 2.89,
-      "date": "2026-12-07",
-      "change": -0.009999999999999787,
+      "value": 2.88,
+      "date": "2026-12-08",
+      "change": -0.010000000000000231,
       "status": "positive",
       "source": "FRED",
       "source_title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis, Inflation-Indexed",
       "frequency": "Daily",
-      "last_updated": "2026-12-08 15:16:36-06",
+      "last_updated": "2026-12-09 15:16:28-06",
       "history": [
-        {
-          "date": "2025-12-22",
-          "value": 1.94
-        },
         {
           "date": "2025-12-23",
           "value": 1.94
@@ -8791,6 +8787,10 @@
         {
           "date": "2026-12-07",
           "value": 2.89
+        },
+        {
+          "date": "2026-12-08",
+          "value": 2.88
         }
       ]
     },
@@ -12708,19 +12708,15 @@
       "section": "Inflation",
       "unit": "%",
       "importance": 4,
-      "value": 2.13,
-      "date": "2026-12-08",
-      "change": 0.020000000000000018,
+      "value": 2.14,
+      "date": "2026-12-09",
+      "change": 0.010000000000000231,
       "status": "negative",
       "source": "FRED",
       "source_title": "5-Year Breakeven Inflation Rate",
       "frequency": "Daily",
-      "last_updated": "2026-12-08 16:02:31-06",
+      "last_updated": "2026-12-09 16:02:42-06",
       "history": [
-        {
-          "date": "2025-12-23",
-          "value": 2.24
-        },
         {
           "date": "2025-12-24",
           "value": 2.24
@@ -13676,6 +13672,10 @@
         {
           "date": "2026-12-08",
           "value": 2.13
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2.14
         }
       ]
     },
@@ -13685,19 +13685,15 @@
       "section": "Inflation",
       "unit": "%",
       "importance": 4,
-      "value": 2.13,
-      "date": "2026-12-08",
-      "change": 0.009999999999999787,
-      "status": "negative",
+      "value": 2.11,
+      "date": "2026-12-09",
+      "change": -0.020000000000000018,
+      "status": "positive",
       "source": "FRED",
       "source_title": "10-Year Breakeven Inflation Rate",
       "frequency": "Daily",
-      "last_updated": "2026-12-08 16:02:33-06",
+      "last_updated": "2026-12-09 16:02:41-06",
       "history": [
-        {
-          "date": "2025-12-23",
-          "value": 2.24
-        },
         {
           "date": "2025-12-24",
           "value": 2.24
@@ -14653,6 +14649,10 @@
         {
           "date": "2026-12-08",
           "value": 2.13
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2.11
         }
       ]
     },
@@ -26267,19 +26267,15 @@
       "section": "Financial Conditions",
       "unit": "index",
       "importance": 5,
-      "value": -0.407,
-      "date": "2026-11-27",
-      "change": 0.013000000000000012,
+      "value": -0.422,
+      "date": "2026-12-04",
+      "change": 0.0010000000000000009,
       "status": "negative",
       "source": "FRED",
       "source_title": "Chicago Fed National Financial Conditions Index",
       "frequency": "Weekly, Ending Friday",
-      "last_updated": "2026-12-02 07:36:30-06",
+      "last_updated": "2026-12-09 09:58:28-06",
       "history": [
-        {
-          "date": "2022-04-29",
-          "value": -0.336
-        },
         {
           "date": "2022-05-06",
           "value": -0.319
@@ -26542,7 +26538,7 @@
         },
         {
           "date": "2023-08-04",
-          "value": -0.297
+          "value": -0.296
         },
         {
           "date": "2023-08-11",
@@ -26558,7 +26554,7 @@
         },
         {
           "date": "2023-09-01",
-          "value": -0.339
+          "value": -0.338
         },
         {
           "date": "2023-09-08",
@@ -26590,7 +26586,7 @@
         },
         {
           "date": "2023-10-27",
-          "value": -0.286
+          "value": -0.285
         },
         {
           "date": "2023-11-03",
@@ -26718,7 +26714,7 @@
         },
         {
           "date": "2024-06-07",
-          "value": -0.405
+          "value": -0.404
         },
         {
           "date": "2024-06-14",
@@ -26742,7 +26738,7 @@
         },
         {
           "date": "2024-07-19",
-          "value": -0.366
+          "value": -0.365
         },
         {
           "date": "2024-07-26",
@@ -26750,7 +26746,7 @@
         },
         {
           "date": "2024-08-02",
-          "value": -0.361
+          "value": -0.36
         },
         {
           "date": "2024-08-09",
@@ -26758,7 +26754,7 @@
         },
         {
           "date": "2024-08-16",
-          "value": -0.371
+          "value": -0.37
         },
         {
           "date": "2024-08-23",
@@ -26782,7 +26778,7 @@
         },
         {
           "date": "2024-09-27",
-          "value": -0.429
+          "value": -0.428
         },
         {
           "date": "2024-10-04",
@@ -26850,7 +26846,7 @@
         },
         {
           "date": "2025-01-24",
-          "value": -0.507
+          "value": -0.506
         },
         {
           "date": "2025-01-31",
@@ -26922,7 +26918,7 @@
         },
         {
           "date": "2025-05-30",
-          "value": -0.467
+          "value": -0.466
         },
         {
           "date": "2025-06-06",
@@ -26938,7 +26934,7 @@
         },
         {
           "date": "2025-06-27",
-          "value": -0.497
+          "value": -0.496
         },
         {
           "date": "2025-07-04",
@@ -26962,7 +26958,7 @@
         },
         {
           "date": "2025-08-08",
-          "value": -0.523
+          "value": -0.522
         },
         {
           "date": "2025-08-15",
@@ -26974,7 +26970,7 @@
         },
         {
           "date": "2025-08-29",
-          "value": -0.527
+          "value": -0.526
         },
         {
           "date": "2025-09-05",
@@ -27038,7 +27034,7 @@
         },
         {
           "date": "2025-12-19",
-          "value": -0.525
+          "value": -0.526
         },
         {
           "date": "2025-12-26",
@@ -27078,7 +27074,7 @@
         },
         {
           "date": "2026-02-27",
-          "value": -0.507
+          "value": -0.508
         },
         {
           "date": "2026-03-06",
@@ -27106,7 +27102,7 @@
         },
         {
           "date": "2026-04-17",
-          "value": -0.486
+          "value": -0.485
         },
         {
           "date": "2026-04-24",
@@ -27118,11 +27114,11 @@
         },
         {
           "date": "2026-05-08",
-          "value": -0.508
+          "value": -0.507
         },
         {
           "date": "2026-05-15",
-          "value": -0.509
+          "value": -0.508
         },
         {
           "date": "2026-05-22",
@@ -27142,7 +27138,7 @@
         },
         {
           "date": "2026-06-19",
-          "value": -0.505
+          "value": -0.506
         },
         {
           "date": "2026-06-26",
@@ -27170,11 +27166,11 @@
         },
         {
           "date": "2026-08-07",
-          "value": -0.542
+          "value": -0.541
         },
         {
           "date": "2026-08-14",
-          "value": -0.545
+          "value": -0.544
         },
         {
           "date": "2026-08-21",
@@ -27186,15 +27182,15 @@
         },
         {
           "date": "2026-09-04",
-          "value": -0.537
+          "value": -0.538
         },
         {
           "date": "2026-09-11",
-          "value": -0.529
+          "value": -0.53
         },
         {
           "date": "2026-09-18",
-          "value": -0.519
+          "value": -0.52
         },
         {
           "date": "2026-09-25",
@@ -27202,27 +27198,27 @@
         },
         {
           "date": "2026-10-02",
-          "value": -0.496
+          "value": -0.495
         },
         {
           "date": "2026-10-09",
-          "value": -0.486
+          "value": -0.484
         },
         {
           "date": "2026-10-16",
-          "value": -0.476
+          "value": -0.472
         },
         {
           "date": "2026-10-23",
-          "value": -0.466
+          "value": -0.461
         },
         {
           "date": "2026-10-30",
-          "value": -0.456
+          "value": -0.45
         },
         {
           "date": "2026-11-06",
-          "value": -0.446
+          "value": -0.441
         },
         {
           "date": "2026-11-13",
@@ -27230,11 +27226,15 @@
         },
         {
           "date": "2026-11-20",
-          "value": -0.42
+          "value": -0.427
         },
         {
           "date": "2026-11-27",
-          "value": -0.407
+          "value": -0.423
+        },
+        {
+          "date": "2026-12-04",
+          "value": -0.422
         }
       ]
     },
@@ -27244,22 +27244,18 @@
       "section": "Financial Conditions",
       "unit": "index",
       "importance": 4,
-      "value": -0.428,
-      "date": "2026-11-27",
-      "change": 0.015000000000000013,
+      "value": -0.455,
+      "date": "2026-12-04",
+      "change": 0.0010000000000000009,
       "status": "negative",
       "source": "FRED",
       "source_title": "Chicago Fed Adjusted National Financial Conditions Index",
       "frequency": "Weekly, Ending Friday",
-      "last_updated": "2026-12-02 07:37:44-06",
+      "last_updated": "2026-12-09 09:59:12-06",
       "history": [
         {
-          "date": "2022-04-29",
-          "value": -0.23
-        },
-        {
           "date": "2022-05-06",
-          "value": -0.185
+          "value": -0.186
         },
         {
           "date": "2022-05-13",
@@ -27271,11 +27267,11 @@
         },
         {
           "date": "2022-05-27",
-          "value": -0.139
+          "value": -0.14
         },
         {
           "date": "2022-06-03",
-          "value": -0.118
+          "value": -0.119
         },
         {
           "date": "2022-06-10",
@@ -27283,11 +27279,11 @@
         },
         {
           "date": "2022-06-17",
-          "value": -0.034
+          "value": -0.035
         },
         {
           "date": "2022-06-24",
-          "value": -0.001
+          "value": -0.002
         },
         {
           "date": "2022-07-01",
@@ -27299,11 +27295,11 @@
         },
         {
           "date": "2022-07-15",
-          "value": -0.087
+          "value": -0.088
         },
         {
           "date": "2022-07-22",
-          "value": -0.145
+          "value": -0.146
         },
         {
           "date": "2022-07-29",
@@ -27311,11 +27307,11 @@
         },
         {
           "date": "2022-08-05",
-          "value": -0.205
+          "value": -0.206
         },
         {
           "date": "2022-08-12",
-          "value": -0.207
+          "value": -0.208
         },
         {
           "date": "2022-08-19",
@@ -27363,7 +27359,7 @@
         },
         {
           "date": "2022-11-04",
-          "value": -0.122
+          "value": -0.123
         },
         {
           "date": "2022-11-11",
@@ -27399,7 +27395,7 @@
         },
         {
           "date": "2023-01-06",
-          "value": -0.252
+          "value": -0.251
         },
         {
           "date": "2023-01-13",
@@ -27431,7 +27427,7 @@
         },
         {
           "date": "2023-03-03",
-          "value": -0.219
+          "value": -0.22
         },
         {
           "date": "2023-03-10",
@@ -27455,7 +27451,7 @@
         },
         {
           "date": "2023-04-14",
-          "value": -0.184
+          "value": -0.183
         },
         {
           "date": "2023-04-21",
@@ -27491,7 +27487,7 @@
         },
         {
           "date": "2023-06-16",
-          "value": -0.257
+          "value": -0.258
         },
         {
           "date": "2023-06-23",
@@ -27555,7 +27551,7 @@
         },
         {
           "date": "2023-10-06",
-          "value": -0.257
+          "value": -0.258
         },
         {
           "date": "2023-10-13",
@@ -27567,7 +27563,7 @@
         },
         {
           "date": "2023-10-27",
-          "value": -0.256
+          "value": -0.257
         },
         {
           "date": "2023-11-03",
@@ -27583,7 +27579,7 @@
         },
         {
           "date": "2023-11-24",
-          "value": -0.334
+          "value": -0.335
         },
         {
           "date": "2023-12-01",
@@ -27659,15 +27655,15 @@
         },
         {
           "date": "2024-04-05",
-          "value": -0.481
+          "value": -0.48
         },
         {
           "date": "2024-04-12",
-          "value": -0.473
+          "value": -0.472
         },
         {
           "date": "2024-04-19",
-          "value": -0.467
+          "value": -0.466
         },
         {
           "date": "2024-04-26",
@@ -27695,7 +27691,7 @@
         },
         {
           "date": "2024-06-07",
-          "value": -0.444
+          "value": -0.443
         },
         {
           "date": "2024-06-14",
@@ -27719,7 +27715,7 @@
         },
         {
           "date": "2024-07-19",
-          "value": -0.38
+          "value": -0.381
         },
         {
           "date": "2024-07-26",
@@ -27731,7 +27727,7 @@
         },
         {
           "date": "2024-08-09",
-          "value": -0.374
+          "value": -0.375
         },
         {
           "date": "2024-08-16",
@@ -27739,7 +27735,7 @@
         },
         {
           "date": "2024-08-23",
-          "value": -0.408
+          "value": -0.409
         },
         {
           "date": "2024-08-30",
@@ -27747,7 +27743,7 @@
         },
         {
           "date": "2024-09-06",
-          "value": -0.45
+          "value": -0.451
         },
         {
           "date": "2024-09-13",
@@ -27791,7 +27787,7 @@
         },
         {
           "date": "2024-11-22",
-          "value": -0.555
+          "value": -0.554
         },
         {
           "date": "2024-11-29",
@@ -27815,11 +27811,11 @@
         },
         {
           "date": "2025-01-03",
-          "value": -0.536
+          "value": -0.537
         },
         {
           "date": "2025-01-10",
-          "value": -0.542
+          "value": -0.543
         },
         {
           "date": "2025-01-17",
@@ -27875,11 +27871,11 @@
         },
         {
           "date": "2025-04-18",
-          "value": -0.391
+          "value": -0.392
         },
         {
           "date": "2025-04-25",
-          "value": -0.402
+          "value": -0.403
         },
         {
           "date": "2025-05-02",
@@ -27895,7 +27891,7 @@
         },
         {
           "date": "2025-05-23",
-          "value": -0.486
+          "value": -0.487
         },
         {
           "date": "2025-05-30",
@@ -27903,7 +27899,7 @@
         },
         {
           "date": "2025-06-06",
-          "value": -0.5
+          "value": -0.501
         },
         {
           "date": "2025-06-13",
@@ -27971,7 +27967,7 @@
         },
         {
           "date": "2025-10-03",
-          "value": -0.57
+          "value": -0.571
         },
         {
           "date": "2025-10-10",
@@ -28003,7 +27999,7 @@
         },
         {
           "date": "2025-11-28",
-          "value": -0.543
+          "value": -0.542
         },
         {
           "date": "2025-12-05",
@@ -28023,7 +28019,7 @@
         },
         {
           "date": "2026-01-02",
-          "value": -0.553
+          "value": -0.552
         },
         {
           "date": "2026-01-09",
@@ -28067,15 +28063,15 @@
         },
         {
           "date": "2026-03-20",
-          "value": -0.424
+          "value": -0.425
         },
         {
           "date": "2026-03-27",
-          "value": -0.42
+          "value": -0.421
         },
         {
           "date": "2026-04-03",
-          "value": -0.43
+          "value": -0.431
         },
         {
           "date": "2026-04-10",
@@ -28099,15 +28095,15 @@
         },
         {
           "date": "2026-05-15",
-          "value": -0.478
+          "value": -0.479
         },
         {
           "date": "2026-05-22",
-          "value": -0.482
+          "value": -0.483
         },
         {
           "date": "2026-05-29",
-          "value": -0.493
+          "value": -0.494
         },
         {
           "date": "2026-06-05",
@@ -28119,23 +28115,23 @@
         },
         {
           "date": "2026-06-19",
-          "value": -0.532
+          "value": -0.533
         },
         {
           "date": "2026-06-26",
-          "value": -0.538
+          "value": -0.539
         },
         {
           "date": "2026-07-03",
-          "value": -0.541
+          "value": -0.542
         },
         {
           "date": "2026-07-10",
-          "value": -0.544
+          "value": -0.545
         },
         {
           "date": "2026-07-17",
-          "value": -0.548
+          "value": -0.549
         },
         {
           "date": "2026-07-24",
@@ -28147,11 +28143,11 @@
         },
         {
           "date": "2026-08-07",
-          "value": -0.558
+          "value": -0.557
         },
         {
           "date": "2026-08-14",
-          "value": -0.555
+          "value": -0.554
         },
         {
           "date": "2026-08-21",
@@ -28159,19 +28155,19 @@
         },
         {
           "date": "2026-08-28",
-          "value": -0.536
+          "value": -0.537
         },
         {
           "date": "2026-09-04",
-          "value": -0.524
+          "value": -0.525
         },
         {
           "date": "2026-09-11",
-          "value": -0.512
+          "value": -0.513
         },
         {
           "date": "2026-09-18",
-          "value": -0.499
+          "value": -0.5
         },
         {
           "date": "2026-09-25",
@@ -28179,39 +28175,43 @@
         },
         {
           "date": "2026-10-02",
-          "value": -0.476
+          "value": -0.475
         },
         {
           "date": "2026-10-09",
-          "value": -0.469
+          "value": -0.468
         },
         {
           "date": "2026-10-16",
-          "value": -0.465
+          "value": -0.464
         },
         {
           "date": "2026-10-23",
-          "value": -0.463
+          "value": -0.462
         },
         {
           "date": "2026-10-30",
-          "value": -0.463
-        },
-        {
-          "date": "2026-11-06",
           "value": -0.461
         },
         {
+          "date": "2026-11-06",
+          "value": -0.462
+        },
+        {
           "date": "2026-11-13",
-          "value": -0.456
+          "value": -0.462
         },
         {
           "date": "2026-11-20",
-          "value": -0.443
+          "value": -0.458
         },
         {
           "date": "2026-11-27",
-          "value": -0.428
+          "value": -0.456
+        },
+        {
+          "date": "2026-12-04",
+          "value": -0.455
         }
       ]
     },
@@ -28221,19 +28221,15 @@
       "section": "Financial Conditions",
       "unit": "%",
       "importance": 5,
-      "value": 3.63,
-      "date": "2026-12-07",
-      "change": 0.08000000000000007,
-      "status": "negative",
+      "value": 3.6,
+      "date": "2026-12-08",
+      "change": -0.029999999999999805,
+      "status": "positive",
       "source": "FRED",
       "source_title": "ICE BofA US High Yield Index Option-Adjusted Spread",
       "frequency": "Daily, Close",
-      "last_updated": "2026-12-08 11:19:30-06",
+      "last_updated": "2026-12-09 09:38:50-06",
       "history": [
-        {
-          "date": "2026-01-09",
-          "value": 2.74
-        },
         {
           "date": "2026-01-12",
           "value": 2.74
@@ -29189,6 +29185,10 @@
         {
           "date": "2026-12-07",
           "value": 3.63
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.6
         }
       ]
     },
@@ -29198,19 +29198,15 @@
       "section": "Financial Conditions",
       "unit": "%",
       "importance": 4,
-      "value": 0.96,
-      "date": "2026-12-07",
-      "change": 0.020000000000000018,
-      "status": "negative",
+      "value": 0.95,
+      "date": "2026-12-08",
+      "change": -0.010000000000000009,
+      "status": "positive",
       "source": "FRED",
       "source_title": "ICE BofA US Corporate Index Option-Adjusted Spread",
       "frequency": "Daily, Close",
-      "last_updated": "2026-12-08 11:14:40-06",
+      "last_updated": "2026-12-09 09:38:30-06",
       "history": [
-        {
-          "date": "2026-01-09",
-          "value": 0.78
-        },
         {
           "date": "2026-01-12",
           "value": 0.78
@@ -30166,6 +30162,10 @@
         {
           "date": "2026-12-07",
           "value": 0.96
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0.95
         }
       ]
     },
@@ -30175,19 +30175,15 @@
       "section": "Financial Conditions",
       "unit": "index",
       "importance": 5,
-      "value": 23.26,
-      "date": "2026-12-07",
-      "change": 1.5899999999999999,
-      "status": "negative",
+      "value": 21.83,
+      "date": "2026-12-08",
+      "change": -1.4300000000000033,
+      "status": "positive",
       "source": "FRED",
       "source_title": "CBOE Volatility Index: VIX",
       "frequency": "Daily, Close",
-      "last_updated": "2026-12-08 08:37:26-06",
+      "last_updated": "2026-12-09 08:37:27-06",
       "history": [
-        {
-          "date": "2026-01-05",
-          "value": 14.9
-        },
         {
           "date": "2026-01-06",
           "value": 14.75
@@ -31143,6 +31139,10 @@
         {
           "date": "2026-12-07",
           "value": 23.26
+        },
+        {
+          "date": "2026-12-08",
+          "value": 21.83
         }
       ]
     },
@@ -33106,19 +33106,15 @@
       "section": "Liquidity",
       "unit": "$bn",
       "importance": 4,
-      "value": 0.481,
-      "date": "2026-12-08",
-      "change": -0.20500000000000007,
+      "value": 0.281,
+      "date": "2026-12-09",
+      "change": -0.19999999999999996,
       "status": "negative",
       "source": "FRED",
       "source_title": "Overnight Reverse Repurchase Agreements: Treasury Securities Sold by the Federal Reserve in the Temporary Open Market Operations",
       "frequency": "Daily",
-      "last_updated": "2026-12-08 13:02:47-06",
+      "last_updated": "2026-12-09 13:02:30-06",
       "history": [
-        {
-          "date": "2025-12-22",
-          "value": 1.523
-        },
         {
           "date": "2025-12-23",
           "value": 5.893
@@ -34074,6 +34070,10 @@
         {
           "date": "2026-12-08",
           "value": 0.481
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0.281
         }
       ]
     },
