@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:04:50.377992+00:00",
+  "generated_at": "2026-12-25T18:54:54.786498+00:00",
   "metrics": [
     {
       "id": "DFF",
@@ -5869,19 +5869,15 @@
       "section": "Rates",
       "unit": "pp",
       "importance": 4,
-      "value": 0.17,
-      "date": "2026-12-23",
-      "change": 0.0,
-      "status": "neutral",
+      "value": 0.19,
+      "date": "2026-12-24",
+      "change": 0.01999999999999999,
+      "status": "positive",
       "source": "FRED",
       "source_title": "10-Year Treasury Constant Maturity Minus 2-Year Treasury Constant Maturity",
       "frequency": "Daily",
-      "last_updated": "2026-12-23 16:03:33-06",
+      "last_updated": "2026-12-24 16:03:35-06",
       "history": [
-        {
-          "date": "2026-01-09",
-          "value": 0.64
-        },
         {
           "date": "2026-01-12",
           "value": 0.65
@@ -6837,6 +6833,10 @@
         {
           "date": "2026-12-23",
           "value": 0.17
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0.19
         }
       ]
     },
@@ -6846,19 +6846,15 @@
       "section": "Rates",
       "unit": "pp",
       "importance": 4,
-      "value": 0.57,
-      "date": "2026-12-23",
-      "change": 0.0,
-      "status": "neutral",
+      "value": 0.58,
+      "date": "2026-12-24",
+      "change": 0.010000000000000009,
+      "status": "positive",
       "source": "FRED",
       "source_title": "10-Year Treasury Constant Maturity Minus 3-Month Treasury Constant Maturity",
       "frequency": "Daily",
-      "last_updated": "2026-12-23 16:03:30-06",
+      "last_updated": "2026-12-24 16:03:35-06",
       "history": [
-        {
-          "date": "2026-01-09",
-          "value": 0.56
-        },
         {
           "date": "2026-01-12",
           "value": 0.52
@@ -7814,6 +7810,10 @@
         {
           "date": "2026-12-23",
           "value": 0.57
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0.58
         }
       ]
     },
@@ -12708,19 +12708,15 @@
       "section": "Inflation",
       "unit": "%",
       "importance": 4,
-      "value": 2.18,
-      "date": "2026-12-23",
-      "change": 0.020000000000000018,
-      "status": "negative",
+      "value": 2.16,
+      "date": "2026-12-24",
+      "change": -0.020000000000000018,
+      "status": "positive",
       "source": "FRED",
       "source_title": "5-Year Breakeven Inflation Rate",
       "frequency": "Daily",
-      "last_updated": "2026-12-23 16:03:32-06",
+      "last_updated": "2026-12-24 16:03:35-06",
       "history": [
-        {
-          "date": "2026-01-09",
-          "value": 2.32
-        },
         {
           "date": "2026-01-12",
           "value": 2.36
@@ -13676,6 +13672,10 @@
         {
           "date": "2026-12-23",
           "value": 2.18
+        },
+        {
+          "date": "2026-12-24",
+          "value": 2.16
         }
       ]
     },
@@ -13686,18 +13686,14 @@
       "unit": "%",
       "importance": 4,
       "value": 2.17,
-      "date": "2026-12-23",
-      "change": 0.009999999999999787,
-      "status": "negative",
+      "date": "2026-12-24",
+      "change": 0.0,
+      "status": "neutral",
       "source": "FRED",
       "source_title": "10-Year Breakeven Inflation Rate",
       "frequency": "Daily",
-      "last_updated": "2026-12-23 16:03:34-06",
+      "last_updated": "2026-12-24 16:03:36-06",
       "history": [
-        {
-          "date": "2026-01-09",
-          "value": 2.28
-        },
         {
           "date": "2026-01-12",
           "value": 2.29
@@ -14652,6 +14648,10 @@
         },
         {
           "date": "2026-12-23",
+          "value": 2.17
+        },
+        {
+          "date": "2026-12-24",
           "value": 2.17
         }
       ]
