@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:51:29.975978+00:00",
+  "generated_at": "2026-12-29T20:17:11.815776+00:00",
   "metrics": [
     {
       "id": "DFF",
@@ -28221,19 +28221,15 @@
       "section": "Financial Conditions",
       "unit": "%",
       "importance": 5,
-      "value": 3.53,
-      "date": "2026-12-24",
-      "change": -0.020000000000000018,
+      "value": 3.52,
+      "date": "2026-12-28",
+      "change": -0.009999999999999787,
       "status": "positive",
       "source": "FRED",
       "source_title": "ICE BofA US High Yield Index Option-Adjusted Spread",
       "frequency": "Daily, Close",
-      "last_updated": "2026-12-28 10:11:53-06",
+      "last_updated": "2026-12-29 10:07:53-06",
       "history": [
-        {
-          "date": "2026-01-28",
-          "value": 2.72
-        },
         {
           "date": "2026-01-29",
           "value": 2.77
@@ -29189,6 +29185,10 @@
         {
           "date": "2026-12-24",
           "value": 3.53
+        },
+        {
+          "date": "2026-12-28",
+          "value": 3.52
         }
       ]
     },
@@ -29199,18 +29199,14 @@
       "unit": "%",
       "importance": 4,
       "value": 0.96,
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "change": 0.0,
       "status": "neutral",
       "source": "FRED",
       "source_title": "ICE BofA US Corporate Index Option-Adjusted Spread",
       "frequency": "Daily, Close",
-      "last_updated": "2026-12-28 10:09:48-06",
+      "last_updated": "2026-12-29 10:04:24-06",
       "history": [
-        {
-          "date": "2026-01-28",
-          "value": 0.73
-        },
         {
           "date": "2026-01-29",
           "value": 0.74
@@ -30166,6 +30162,10 @@
         {
           "date": "2026-12-24",
           "value": 0.96
+        },
+        {
+          "date": "2026-12-28",
+          "value": 0.96
         }
       ]
     },
@@ -30175,19 +30175,15 @@
       "section": "Financial Conditions",
       "unit": "index",
       "importance": 5,
-      "value": 14.82,
-      "date": "2026-12-24",
-      "change": -0.8599999999999994,
-      "status": "positive",
+      "value": 15.43,
+      "date": "2026-12-28",
+      "change": 0.6099999999999994,
+      "status": "negative",
       "source": "FRED",
       "source_title": "CBOE Volatility Index: VIX",
       "frequency": "Daily, Close",
-      "last_updated": "2026-12-28 08:37:34-06",
+      "last_updated": "2026-12-29 08:38:23-06",
       "history": [
-        {
-          "date": "2026-01-22",
-          "value": 15.64
-        },
         {
           "date": "2026-01-23",
           "value": 16.09
@@ -31143,6 +31139,10 @@
         {
           "date": "2026-12-24",
           "value": 14.82
+        },
+        {
+          "date": "2026-12-28",
+          "value": 15.43
         }
       ]
     },
@@ -33106,19 +33106,15 @@
       "section": "Liquidity",
       "unit": "$bn",
       "importance": 4,
-      "value": 0.85,
-      "date": "2026-12-28",
-      "change": 0.0,
-      "status": "neutral",
+      "value": 0.725,
+      "date": "2026-12-29",
+      "change": -0.125,
+      "status": "negative",
       "source": "FRED",
       "source_title": "Overnight Reverse Repurchase Agreements: Treasury Securities Sold by the Federal Reserve in the Temporary Open Market Operations",
       "frequency": "Daily",
-      "last_updated": "2026-12-28 13:02:29-06",
+      "last_updated": "2026-12-29 13:03:37-06",
       "history": [
-        {
-          "date": "2026-01-12",
-          "value": 3.402
-        },
         {
           "date": "2026-01-13",
           "value": 3.277
@@ -34074,6 +34070,10 @@
         {
           "date": "2026-12-28",
           "value": 0.85
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.725
         }
       ]
     },
